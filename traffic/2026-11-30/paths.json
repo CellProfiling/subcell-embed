@@ -1,0 +1,38 @@
+[
+    {
+        "path": "/CellProfiling/subcell-embed",
+        "title": "Overview",
+        "count": 29,
+        "uniques": 20
+    },
+    {
+        "path": "/CellProfiling/subcell-embed/blob/main/requirements.txt",
+        "title": "/blob/main/requirements.txt",
+        "count": 2,
+        "uniques": 2
+    },
+    {
+        "path": "/CellProfiling/subcell-embed/fork",
+        "title": "/fork",
+        "count": 2,
+        "uniques": 1
+    },
+    {
+        "path": "/CellProfiling/subcell-embed/blob/1af2490b6780665ad5fdefe234f5026f8f2f4b57/models/lightning/contrast_mae.py",
+        "title": "/blob/1af2490b6780665ad5fdefe234f5026f8f2f4b57/models/lightning/contrast_mae.py",
+        "count": 1,
+        "uniques": 1
+    },
+    {
+        "path": "/CellProfiling/subcell-embed/blob/1af2490b6780665ad5fdefe234f5026f8f2f4b57/models/ntxent.py",
+        "title": "/blob/1af2490b6780665ad5fdefe234f5026f8f2f4b57/models/ntxent.py",
+        "count": 1,
+        "uniques": 1
+    },
+    {
+        "path": "/CellProfiling/subcell-embed/commits/main/requirements.txt",
+        "title": "/commits/main/requirements.txt",
+        "count": 1,
+        "uniques": 1
+    }
+]
