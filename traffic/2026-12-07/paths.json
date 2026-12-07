@@ -1,0 +1,62 @@
+[
+    {
+        "path": "/CellProfiling/subcell-embed",
+        "title": "Overview",
+        "count": 18,
+        "uniques": 14
+    },
+    {
+        "path": "/CellProfiling/subcell-embed/tree/main/annotations/splits",
+        "title": "/tree/main/annotations/splits",
+        "count": 5,
+        "uniques": 2
+    },
+    {
+        "path": "/CellProfiling/subcell-embed/tree/main",
+        "title": "/tree/main",
+        "count": 4,
+        "uniques": 1
+    },
+    {
+        "path": "/CellProfiling/subcell-embed/tree/main/annotations",
+        "title": "/tree/main/annotations",
+        "count": 3,
+        "uniques": 2
+    },
+    {
+        "path": "/CellProfiling/subcell-embed/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 2,
+        "uniques": 2
+    },
+    {
+        "path": "/CellProfiling/subcell-embed/blob/main/annotations/splits/valid_antibodies.txt",
+        "title": "/blob/main/annotations/splits/valid_antibodies.txt",
+        "count": 2,
+        "uniques": 2
+    },
+    {
+        "path": "/CellProfiling/subcell-embed/blob/main/requirements.txt",
+        "title": "/blob/main/requirements.txt",
+        "count": 2,
+        "uniques": 2
+    },
+    {
+        "path": "/CellProfiling/subcell-embed/blob/1af2490b6780665ad5fdefe234f5026f8f2f4b57/models/lightning/contrast_mae.py",
+        "title": "/blob/1af2490b6780665ad5fdefe234f5026f8f2f4b57/models/lightning/contrast_mae.py",
+        "count": 1,
+        "uniques": 1
+    },
+    {
+        "path": "/CellProfiling/subcell-embed/blob/1af2490b6780665ad5fdefe234f5026f8f2f4b57/models/ntxent.py",
+        "title": "/blob/1af2490b6780665ad5fdefe234f5026f8f2f4b57/models/ntxent.py",
+        "count": 1,
+        "uniques": 1
+    },
+    {
+        "path": "/CellProfiling/subcell-embed/blob/main/annotations/splits/test_antibodies.txt",
+        "title": "/blob/main/annotations/splits/test_antibodies.txt",
+        "count": 1,
+        "uniques": 1
+    }
+]
